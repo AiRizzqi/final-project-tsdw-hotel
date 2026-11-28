@@ -1,0 +1,33 @@
+variable_name,data_type_raw,data_type_target,unit_or_format,description,allowed_or_expected_values,domain_constraints
+hotel,string,category,text,Jenis properti hotel,Resort Hotel (H1) / City Hotel (H2),Wajib diisi; salah satu dari Resort Hotel atau City Hotel
+is_canceled,integer,integer (binary),0 atau 1,Indikator apakah pemesanan dibatalkan,0 = Not Canceled; 1 = Canceled,Biner [0; 1]
+lead_time,integer,integer,hari,Jumlah hari antara tanggal pemesanan masuk ke sistem PMS dan tanggal kedatangan,>= 0,Nilai non-negatif; batas wajar <= 737 hari
+arrival_date_year,integer,integer,YYYY,Tahun kedatangan tamu,2015; 2016; 2017,Rentang tahun 2015 s.d. 2017
+arrival_date_month,string,category,Nama bulan,Bulan kedatangan tamu,January s.d. December,12 nama bulan baku
+arrival_date_week_number,integer,integer,minggu ke-,Nomor minggu dalam setahun untuk tanggal kedatangan,1 s.d. 53,Rentang [1; 53]
+arrival_date_day_of_month,integer,integer,hari ke-,Tanggal kedatangan tamu dalam bulan,1 s.d. 31,Rentang [1; 31]
+stays_in_weekend_nights,integer,integer,malam,Jumlah malam akhir pekan (Sabtu/Minggu) yang dipesan,>= 0,Nilai non-negatif
+stays_in_week_nights,integer,integer,malam,Jumlah malam hari kerja (Senin-Jumat) yang dipesan,>= 0,Nilai non-negatif
+adults,integer,integer,orang,Jumlah tamu dewasa,>= 0,Nilai non-negatif; total tamu (adults+children+babies) > 0
+children,float/integer,integer,orang,Jumlah anak-anak,>= 0,Nilai non-negatif; missing di H2 perlu penanganan
+babies,integer,integer,orang,Jumlah bayi,>= 0,Nilai non-negatif
+meal,string,category,kode paket,Jenis paket makanan yang dipesan,BB (Bed & Breakfast); HB (Half Board); FB (Full Board); SC/Undefined (Self Catering),Kategori standar perhotelan; Undefined dipetakan ke SC
+country,string,category,ISO 3166-1 alpha-3,Kode negara asal tamu,Kode 3 huruf (e.g. PRT; GBR; FRA; ESP; DEU) atau Unknown,Nilai string 3 huruf; missing dikategorikan Unknown
+market_segment,string,category,segmen pasar,Klasifikasi segmen pasar pemesanan,Direct; Corporate; Online TA; Offline TA/TO; Complementary; Groups; Aviation,Kategori standar; Undefined distandarisasi
+distribution_channel,string,category,saluran distribusi,Saluran distribusi perolehan reservasi,Direct; Corporate; TA/TO; GDS; Undefined,Saluran resmi; Undefined distandarisasi
+is_repeated_guest,integer,integer (binary),0 atau 1,Indikator apakah pemesan adalah tamu langganan,0 = Tamu Baru; 1 = Tamu Berulang,Biner [0; 1]
+previous_cancellations,integer,integer,kali,Jumlah pembatalan pemesanan sebelumnya oleh pelanggan,>= 0,Nilai non-negatif
+previous_bookings_not_canceled,integer,integer,kali,Jumlah pemesanan sebelumnya yang tidak dibatalkan oleh pelanggan,>= 0,Nilai non-negatif
+reserved_room_type,string,category,kode kamar,Kode tipe kamar yang dipesan oleh pelanggan,Karakter A s.d. P (anonymized),Karakter tunggal kapital tanpa spasi
+assigned_room_type,string,category,kode kamar,Kode tipe kamar aktual yang dialokasikan saat check-in,Karakter A s.d. P (anonymized),Karakter tunggal kapital tanpa spasi
+booking_changes,integer,integer,kali,Jumlah perubahan/amandemen reservasi sebelum check-in/batal,>= 0,Nilai non-negatif
+deposit_type,string,category,kategori deposit,Ketentuan deposit jaminan pemesanan,No Deposit; Non Refund; Refundable,Tiga kategori baku
+agent,string/float,string (ID),kode agensi,ID agensi perjalanan yang membuat reservasi,ID numerik unik atau None (Direct),Missing/NULL menandakan booking mandiri (Non-Agent)
+company,string/float,string (ID),kode perusahaan,ID korporasi yang bertanggung jawab membayar reservasi,ID numerik unik atau None (Individual),Missing/NULL menandakan booking perorangan (Non-Corporate)
+days_in_waiting_list,integer,integer,hari,Jumlah hari reservasi berada di waiting list sebelum konfirmasi,>= 0,Nilai non-negatif
+customer_type,string,category,tipe pelanggan,Tipe reservasi pelanggan,Contract; Group; Transient; Transient-Party,Empat kategori baku
+adr,float,float,mata uang (EUR),Average Daily Rate: total tarif penginapan dibagi total malam inap,>= 0.0,ADR >= 0; nilai negatif adalah anomali
+required_car_parking_spaces,integer,integer,slot mobil,Jumlah slot parkir mobil yang diminta tamu,>= 0,Nilai non-negatif (0 s.d. 8)
+total_of_special_requests,integer,integer,jumlah permintaan,Jumlah permintaan khusus tamu (e.g. twin bed; high floor),>= 0,Nilai non-negatif (0 s.d. 5)
+reservation_status,string,category,status akhir,Status terakhir pemesanan,Canceled; Check-Out; No-Show,Tiga status baku
+reservation_status_date,string,datetime,YYYY-MM-DD,Tanggal saat reservation_status terakhir diperbarui,2014-10-17 s.d. 2017-09-14,Format tanggal valid; rentang logis

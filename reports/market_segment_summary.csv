@@ -1,0 +1,14 @@
+hotel,market_segment,total_bookings,total_canceled,cancellation_rate,mean_adr,median_adr,mean_lead_time,total_special_requests
+City Hotel,Aviation,235,52,22.13,100.99,95.0,4.5,27
+City Hotel,Complementary,527,56,10.63,2.67,0.0,11.1,534
+City Hotel,Corporate,2977,640,21.5,83.37,79.0,25.6,851
+City Hotel,Direct,6072,1056,17.39,119.83,111.6,51.4,3446
+City Hotel,Groups,13959,9620,68.92,85.02,75.0,195.4,1297
+City Hotel,Offline TA/TO,16711,7165,42.88,92.88,90.0,141.6,3377
+City Hotel,Online TA,38681,14489,37.46,119.09,114.0,83.0,33769
+Resort Hotel,Complementary,201,33,16.42,3.66,0.0,20.0,155
+Resort Hotel,Corporate,2305,351,15.23,51.65,42.0,17.7,364
+Resort Hotel,Direct,6510,878,13.49,111.72,93.0,48.5,3807
+Resort Hotel,Groups,5831,2474,42.43,66.51,66.0,167.3,427
+Resort Hotel,Offline TA/TO,7470,1136,15.21,74.68,64.9,120.5,3108
+Resort Hotel,Online TA,17729,6248,35.24,113.43,95.0,83.3,16967

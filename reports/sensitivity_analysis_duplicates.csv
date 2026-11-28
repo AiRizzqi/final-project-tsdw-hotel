@@ -1,0 +1,7 @@
+Metrik,Keputusan A (Retain Duplicates),Keputusan B (Deduplicated),Selisih / Dampak
+Ukuran Dataset (Baris),"119,208 baris","87,228 baris","-31,980 baris (-26.83%)"
+Cancellation Rate Keseluruhan,37.08%,27.52%,-9.55% (Tingkat pembatalan turun)
+Cancellation Rate - City Hotel,41.79%,30.10%,-11.69%
+Cancellation Rate - Resort Hotel,27.77%,23.48%,-4.28%
+Average Daily Rate (Mean ADR),101.93 EUR,106.46 EUR,+4.53 EUR (+4.45%)
+Lead Time (Rata-rata Hari),104.1 hari,80.0 hari,-24.1 hari (Lead time lebih pendek)
