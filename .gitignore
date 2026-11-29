@@ -16,8 +16,6 @@ ENV/
 # Data wrangling artifacts & cache
 data/interim/*
 !data/interim/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
 
 # OS generated
 .DS_Store
