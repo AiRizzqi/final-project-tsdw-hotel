@@ -1,0 +1,6 @@
+Indikator,Raw,Cleaned (duplikat dipertahankan),Cleaned + Deduplicated
+Completeness (%),96.61,100.0,100.0
+Uniqueness (%),73.2,73.17,100.0
+Validity (%),99.85,100.0,100.0
+Consistency (%),99.02,100.0,100.0
+Format Teks Bersih (%),53.91,100.0,100.0

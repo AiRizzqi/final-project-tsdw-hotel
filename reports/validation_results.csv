@@ -1,0 +1,11 @@
+check_id,description,status,detail
+V01,Seluruh kolom wajib (asli + turunan) tersedia,PASS,"42 kolom, hilang: tidak ada"
+V02,Integrasi H1+H2 menjaga jumlah baris dan komposisi hotel,PASS,"H1+H2 = 119,390 vs hotels.csv = 119,390"
+V03,Tidak ada missing value pada dataset akhir,PASS,0 sel kosong
+V04,"Tipe data sesuai (integer, float, datetime, biner)",PASS,"integer=True, adr float=True, datetime=True, is_canceled biner=True"
+V05,"Batasan domain terpenuhi (tamu, ADR, lead time, malam)",PASS,"5/5 aturan terpenuhi, gagal: tidak ada"
+V06,Fitur turunan konsisten dengan kolom sumber,PASS,"7/7 fitur turunan konsisten, gagal: tidak ada"
+V07,Kategori terstandarisasi dan teks bersih (tanpa whitespace/NULL),PASS,"'Undefined' tersisa={'meal': 0, 'market_segment': 0, 'distribution_channel': 0}, meal valid=True, teks bersih=True"
+V08,Jumlah baris terhapus sesuai aturan domain pada data mentah,PASS,"baris dihapus: diharapkan 182, aktual 182"
+V09,Dataset deduplikasi tidak memiliki baris duplikat,PASS,"87,228 baris, duplikat tersisa=0, diharapkan 87,228 baris"
+V10,Dataset deduplikasi valid secara statistik dan struktur,PASS,"cancellation rate cleaned=37.08%, deduplicated=27.52%"
