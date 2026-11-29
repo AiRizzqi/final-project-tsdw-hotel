@@ -1,4 +1,4 @@
-Strategi,Asumsi,Ukuran Sampel Akhir,Data Loss (Baris),Data Loss (%),Cancellation Rate (%),Distorsi Distribusi,Keputusan
-1. Listwise Deletion (Drop Rows),Data hilang secara acak (MCAR),118902,488,0.40874445095904177,37.13730635313115,Kehilangan 488 observasi reservasi valid,Ditolak (Mengurangi sampel tanpa justifikasi kuat)
-2. Mode Imputation (Isi PRT),Tamu tanpa data negara berasal dari pasar domestik dominan,119390,0,0.0,37.041628277075134,Menambah frekuensi semu pada PRT (+488),Ditolak (Menyuntikkan bias kebangsaan artifisial)
-3. Domain Flagging ('Unknown'),Ketiadaan kode negara adalah kategori informatif tersendiri,119390,0,0.0,37.041628277075134,Preservasi 100% sampel tanpa mengubah frekuensi negara asli,DITERIMA & DIJADIKAN STANDAR
+Strategi,Asumsi,Ukuran Sampel Akhir,Data Loss (Baris),Data Loss (%),Cancellation Rate (%),Proporsi PRT (%),Distorsi Distribusi,Keputusan
+1. Listwise Deletion (Drop Rows),Data hilang secara acak (MCAR),118902,488,0.40874445095904177,37.13730635313115,40.865586785756335,Kehilangan 488 observasi reservasi valid,Ditolak (Mengurangi sampel tanpa justifikasi kuat)
+2. Mode Imputation (Isi PRT),Tamu tanpa data negara berasal dari pasar domestik dominan,119390,0,0.0,37.041628277075134,41.10729541837675,Menambah frekuensi semu pada PRT (+488),Ditolak (Menyuntikkan bias kebangsaan artifisial)
+3. Domain Flagging ('Unknown'),Ketiadaan kode negara adalah kategori informatif tersendiri,119390,0,0.0,37.041628277075134,40.69855096741771,Preservasi 100% sampel tanpa mengubah frekuensi negara asli,DITERIMA & DIJADIKAN STANDAR
