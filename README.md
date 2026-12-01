@@ -79,14 +79,11 @@ figures/           visualisasi
 requirements.txt
 ```
 
-## Kontribusi Anggota
+## Anggota
 
-| Anggota | Kontribusi |
-|---|---|
-| AiRizzqi | Struktur repositori, Task A dan B (profiling, kamus data, issue log), rancangan awal pembersihan dan transformasi (Task C) |
-| Dapins05 | Perbaikan notebook 03 agar dapat dijalankan end-to-end dengan data mentah, diagnosis missingness dan bukti sensitivity analysis, Task D (validasi dan perbandingan kualitas), Task E (EDA), koreksi issue log dan laporan checkpoint, dokumentasi |
+| Anggota |
 
-Nama dan NRP: _[isi nama / NRP anggota 1]_ dan _[isi nama / NRP anggota 2]_.
+Nama : Muhammad Bahrur Rizqi dan Muhammad Ihsan Dhafinsyah
 
 ## Publikasi
 
